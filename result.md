@@ -11314,7 +11314,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## Unrated
 
-* [Extra Road](https://codeforces.com/problemset/problem/2290/H): dfs and similar greedy trees
+* [Extra Road](https://codeforces.com/problemset/problem/2290/H): binary search dfs and similar greedy trees
 * [Lakeside Trail (Hard Version)](https://codeforces.com/problemset/problem/2290/G2): binary search dp greedy math
 * [Lakeside Trail (Easy Version)](https://codeforces.com/problemset/problem/2290/G1): binary search brute force math
 * [Value Counters](https://codeforces.com/problemset/problem/2290/F): binary search constructive algorithms math
@@ -11323,6 +11323,21 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 * [Books on a Shelf](https://codeforces.com/problemset/problem/2290/C): constructive algorithms greedy sortings
 * [Stubborn Pen](https://codeforces.com/problemset/problem/2290/B): implementation strings
 * [Three Piles](https://codeforces.com/problemset/problem/2290/A): implementation math
+* [Reimu Hakurei and the Youkai](https://codeforces.com/problemset/problem/2288/C): greedy sortings
+* [Youmu Konpaku and the Duel](https://codeforces.com/problemset/problem/2288/A): brute force math
+* [Marisa Kirisame and the Game (Hard Version)](https://codeforces.com/problemset/problem/2287/E2): dp games
+* [Marisa Kirisame and the Game (Easy Version)](https://codeforces.com/problemset/problem/2287/E1): dp games
+* [Patchouli Knowledge and the String](https://codeforces.com/problemset/problem/2287/D): binary search fft hashing strings
+* [Cirno and the Math Problem](https://codeforces.com/problemset/problem/2287/C): bitmasks brute force dp math number theory
+* [Satori Komeiji and the Metro](https://codeforces.com/problemset/problem/2287/B): binary search greedy two pointers
+* [Yukari Yakumo and the Boundary Stones (Hard Version)](https://codeforces.com/problemset/problem/2287/A2): constructive algorithms interactive
+* [Yukari Yakumo and the Boundary Stones (Easy Version)](https://codeforces.com/problemset/problem/2287/A1): dp greedy
+* [Mooclear Reactor 3](https://codeforces.com/problemset/problem/2285/F): data structures divide and conquer dsu graphs
+* [Arithmetic Subarray](https://codeforces.com/problemset/problem/2285/E): data structures greedy implementation sortings two pointers
+* [Reverse Partition](https://codeforces.com/problemset/problem/2285/D): binary search combinatorics data structures math
+* [Max Substitution](https://codeforces.com/problemset/problem/2285/C): combinatorics data structures math sortings two pointers
+* [Diverse String](https://codeforces.com/problemset/problem/2285/B): combinatorics math strings
+* [Composite Permutation](https://codeforces.com/problemset/problem/2285/A): constructive algorithms math
 * [Fun Times](https://codeforces.com/problemset/problem/2284/F): combinatorics data structures dp math matrices
 * [My Mind Is Going](https://codeforces.com/problemset/problem/2284/E): binary search dfs and similar graphs interactive
 * [The Theorem of Two Cans](https://codeforces.com/problemset/problem/2284/D): communication constructive algorithms dfs and similar graphs interactive math trees
