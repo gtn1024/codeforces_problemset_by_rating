@@ -11314,6 +11314,14 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## Unrated
 
+* [Missed Call](https://codeforces.com/problemset/problem/2292/H): dp graphs trees
+* [Soft Memories](https://codeforces.com/problemset/problem/2292/G): greedy sortings
+* [Pink-Black](https://codeforces.com/problemset/problem/2292/F): constructive algorithms dfs and similar dsu graphs
+* [Blush](https://codeforces.com/problemset/problem/2292/E): binary search bitmasks greedy math
+* [Unexpected Precipitation](https://codeforces.com/problemset/problem/2292/D): dp games
+* [Finding Shapes in the Clouds](https://codeforces.com/problemset/problem/2292/C): constructive algorithms strings
+* [Grapefruit Juice](https://codeforces.com/problemset/problem/2292/B): greedy sortings
+* [Picnic for Two](https://codeforces.com/problemset/problem/2292/A): implementation math
 * [Extra Road](https://codeforces.com/problemset/problem/2290/H): binary search dfs and similar greedy trees
 * [Lakeside Trail (Hard Version)](https://codeforces.com/problemset/problem/2290/G2): binary search dp greedy math
 * [Lakeside Trail (Easy Version)](https://codeforces.com/problemset/problem/2290/G1): binary search brute force math
@@ -11323,11 +11331,17 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 * [Books on a Shelf](https://codeforces.com/problemset/problem/2290/C): constructive algorithms greedy sortings
 * [Stubborn Pen](https://codeforces.com/problemset/problem/2290/B): implementation strings
 * [Three Piles](https://codeforces.com/problemset/problem/2290/A): implementation math
+* [Problem from Malinovka](https://codeforces.com/problemset/problem/2289/F): brute force implementation math number theory
+* [The Problem from Silach](https://codeforces.com/problemset/problem/2289/E): brute force data structures dp dsu trees two pointers
+* [Problem from Yuzhnouralsk](https://codeforces.com/problemset/problem/2289/D): data structures greedy sortings two pointers
+* [Problem from Ust-Katav](https://codeforces.com/problemset/problem/2289/C): binary search data structures
+* [Problem from Chebarkul](https://codeforces.com/problemset/problem/2289/B): data structures implementation
+* [Problem from Dolgoderevenskoye](https://codeforces.com/problemset/problem/2289/A): math number theory
 * [Reimu Hakurei and the Youkai](https://codeforces.com/problemset/problem/2288/C): greedy sortings
 * [Youmu Konpaku and the Duel](https://codeforces.com/problemset/problem/2288/A): brute force math
 * [Marisa Kirisame and the Game (Hard Version)](https://codeforces.com/problemset/problem/2287/E2): dp games
 * [Marisa Kirisame and the Game (Easy Version)](https://codeforces.com/problemset/problem/2287/E1): dp games
-* [Patchouli Knowledge and the String](https://codeforces.com/problemset/problem/2287/D): binary search fft hashing strings
+* [Patchouli Knowledge and the String](https://codeforces.com/problemset/problem/2287/D): binary search brute force fft hashing probabilities strings
 * [Cirno and the Math Problem](https://codeforces.com/problemset/problem/2287/C): bitmasks brute force dp math number theory
 * [Satori Komeiji and the Metro](https://codeforces.com/problemset/problem/2287/B): binary search greedy two pointers
 * [Yukari Yakumo and the Boundary Stones (Hard Version)](https://codeforces.com/problemset/problem/2287/A2): constructive algorithms interactive
