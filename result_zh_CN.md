@@ -11319,7 +11319,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 * [Pink-Black](https://codeforces.com/problemset/problem/2292/F): constructive algorithms dfs and similar dsu graphs
 * [Blush](https://codeforces.com/problemset/problem/2292/E): binary search bitmasks greedy math
 * [Unexpected Precipitation](https://codeforces.com/problemset/problem/2292/D): dp games
-* [Finding Shapes in the Clouds](https://codeforces.com/problemset/problem/2292/C): constructive algorithms strings
+* [Finding Shapes in the Clouds](https://codeforces.com/problemset/problem/2292/C): constructive algorithms greedy strings
 * [Grapefruit Juice](https://codeforces.com/problemset/problem/2292/B): greedy sortings
 * [Picnic for Two](https://codeforces.com/problemset/problem/2292/A): implementation math
 * [Extra Road](https://codeforces.com/problemset/problem/2290/H): binary search dfs and similar greedy trees

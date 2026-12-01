@@ -11319,7 +11319,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 [problem:CodeForces-2292F] constructive algorithms, dfs and similar, dsu, graphs
 [problem:CodeForces-2292E] binary search, bitmasks, greedy, math
 [problem:CodeForces-2292D] dp, games
-[problem:CodeForces-2292C] constructive algorithms, strings
+[problem:CodeForces-2292C] constructive algorithms, greedy, strings
 [problem:CodeForces-2292B] greedy, sortings
 [problem:CodeForces-2292A] implementation, math
 [problem:CodeForces-2290H] binary search, dfs and similar, greedy, trees
