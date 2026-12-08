@@ -36,10 +36,19 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 800
 
+[problem:CodeForces-2285A] constructive algorithms, math
+[problem:CodeForces-2284A2] greedy, math, number theory
+[problem:CodeForces-2284A1] greedy, math, number theory
+[problem:CodeForces-2283B] brute force, number theory
+[problem:CodeForces-2283A] greedy, math, two pointers
+[problem:CodeForces-2278B] constructive algorithms, greedy
+[problem:CodeForces-2278A] implementation, sortings, strings
+[problem:CodeForces-2277A] greedy
 [problem:CodeForces-2276A] greedy, math
 [problem:CodeForces-2275B] data structures, implementation
 [problem:CodeForces-2275A] geometry, implementation
 [problem:CodeForces-2274A] dfs and similar, dp, hashing, implementation, math
+[problem:CodeForces-2272A] brute force, constructive algorithms, greedy
 [problem:CodeForces-2271A] constructive algorithms, math
 [problem:CodeForces-2269A] greedy, math
 [problem:CodeForces-2267B] brute force, constructive algorithms, sortings
@@ -1149,6 +1158,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 900
 
+[problem:CodeForces-2277B] constructive algorithms, greedy
 [problem:CodeForces-2263B] constructive algorithms
 [problem:CodeForces-2260B] brute force, math, number theory
 [problem:CodeForces-2258B1] brute force, games, math
@@ -1506,8 +1516,12 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 1000
 
+[problem:CodeForces-2280B] interactive
+[problem:CodeForces-2280A] brute force, implementation
+[problem:CodeForces-2278C] greedy
 [problem:CodeForces-2276B] implementation, strings
 [problem:CodeForces-2275C] brute force, data structures
+[problem:CodeForces-2272B] constructive algorithms, greedy
 [problem:CodeForces-2271B] games
 [problem:CodeForces-2269B] brute force, implementation
 [problem:CodeForces-2266C] greedy, strings
@@ -1921,6 +1935,8 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 1100
 
+[problem:CodeForces-2285B] combinatorics, math, strings
+[problem:CodeForces-2284B] constructive algorithms, greedy, sortings
 [problem:CodeForces-2276C] math, number theory
 [problem:CodeForces-2274B] greedy
 [problem:CodeForces-2261B] bitmasks, greedy, math
@@ -2373,6 +2389,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 1200
 
+[problem:CodeForces-2278D] greedy
 [problem:CodeForces-2268A] constructive algorithms, greedy
 [problem:CodeForces-2267C] greedy, math, number theory
 [problem:CodeForces-2262A1] constructive algorithms, greedy
@@ -2838,8 +2855,12 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 1300
 
+[problem:CodeForces-2284C1] constructive algorithms, dp, graphs, greedy, math, number theory
+[problem:CodeForces-2283C] bitmasks, constructive algorithms
+[problem:CodeForces-2277C] dfs and similar, greedy, trees
 [problem:CodeForces-2275D] binary search, brute force, greedy, implementation
 [problem:CodeForces-2273A] binary search, constructive algorithms, dp, greedy
+[problem:CodeForces-2272C] binary search, constructive algorithms, dp, greedy
 [problem:CodeForces-2261D1] constructive algorithms, greedy, math
 [problem:CodeForces-2260C] bitmasks, greedy
 [problem:CodeForces-2254D] constructive algorithms, math, sortings
@@ -3316,6 +3337,9 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 1400
 
+[problem:CodeForces-2285C] combinatorics, data structures, math, sortings, two pointers
+[problem:CodeForces-2279A] binary search, brute force, data structures, implementation
+[problem:CodeForces-2278E] constructive algorithms, greedy
 [problem:CodeForces-2276D] combinatorics, graphs
 [problem:CodeForces-2271C] bitmasks, constructive algorithms, graphs, greedy, math
 [problem:CodeForces-2267D] constructive algorithms, dp, greedy, sortings, two pointers
@@ -3787,6 +3811,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 1500
 
+[problem:CodeForces-2283D] brute force, constructive algorithms, dfs and similar, trees
 [problem:CodeForces-2275E] dp, implementation
 [problem:CodeForces-2268B] bitmasks, brute force, data structures, math
 [problem:CodeForces-2259E] 2-sat, constructive algorithms, greedy
@@ -4799,6 +4824,10 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 1700
 
+[problem:CodeForces-2284C2] brute force, dp, graphs, greedy, math, number theory
+[problem:CodeForces-2279B] bitmasks, combinatorics, dp
+[problem:CodeForces-2277D1] binary search, bitmasks, brute force, greedy
+[problem:CodeForces-2272D] brute force, constructive algorithms, dfs and similar, dp
 [problem:CodeForces-2271D] binary search, brute force, greedy, implementation, two pointers
 [problem:CodeForces-2267F1] bitmasks, brute force, implementation, sortings
 [problem:CodeForces-2260D] brute force, constructive algorithms, dfs and similar, dp, implementation
@@ -5322,6 +5351,8 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 1800
 
+[problem:CodeForces-2285D] binary search, combinatorics, data structures, math
+[problem:CodeForces-2279C] brute force, greedy, math, sortings
 [problem:CodeForces-2276E] combinatorics, data structures, dp, greedy, strings
 [problem:CodeForces-2275F] hashing, math, number theory
 [problem:CodeForces-2262A2] dp, implementation, math
@@ -5822,6 +5853,8 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 1900
 
+[problem:CodeForces-2283E] combinatorics, dp
+[problem:CodeForces-2278F] dp, math, number theory
 [problem:CodeForces-2275G] binary search, data structures, dsu, graphs, greedy, math, sortings, ternary search
 [problem:CodeForces-2273B] constructive algorithms, math
 [problem:CodeForces-2264D] brute force, chinese remainder theorem, constructive algorithms, math, strings
@@ -6364,6 +6397,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 2000
 
+[problem:CodeForces-2284D] communication, constructive algorithms, dfs and similar, graphs, interactive, math, trees
 [problem:CodeForces-2267E] combinatorics, data structures, math
 [problem:CodeForces-2266F] binary search, brute force, greedy, implementation, math, sortings
 [problem:CodeForces-2262B] binary search, data structures, implementation, two pointers
@@ -6867,6 +6901,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 [problem:CodeForces-2276G] combinatorics, dp, math
 [problem:CodeForces-2273C] brute force, data structures, implementation, math, matrices
+[problem:CodeForces-2272E] binary search, greedy, two pointers
 [problem:CodeForces-2271E] binary search, data structures, greedy
 [problem:CodeForces-2257E] brute force, data structures, divide and conquer, dp, greedy, implementation, sortings
 [problem:CodeForces-2255C] communication, constructive algorithms, expression parsing, greedy, interactive, math, number theory
@@ -7326,6 +7361,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 2200
 
+[problem:CodeForces-2278G] bitmasks, dfs and similar, dp, hashing, number theory, trees
 [problem:CodeForces-2266G] dfs and similar, dp, greedy, math, number theory, trees
 [problem:CodeForces-2264E1] combinatorics, dp, number theory
 [problem:CodeForces-2259H] dfs and similar, dp, dsu, graphs, math
@@ -7806,6 +7842,10 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 2300
 
+[problem:CodeForces-2283F] brute force, data structures, graphs, greedy
+[problem:CodeForces-2279D] constructive algorithms, dp, graphs, shortest paths
+[problem:CodeForces-2277D2] bitmasks, brute force, divide and conquer, dp
+[problem:CodeForces-2272F] dfs and similar, dp, games, trees
 [problem:CodeForces-2271F] constructive algorithms, data structures, dp, greedy, implementation
 [problem:CodeForces-2268C] binary search, bitmasks, data structures, divide and conquer, dsu, greedy, trees, two pointers
 [problem:CodeForces-2267F2] bitmasks, brute force, data structures, dfs and similar, greedy, math, sortings, strings, trees
@@ -8227,8 +8267,11 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 2400
 
+[problem:CodeForces-2277F] data structures, dfs and similar, dsu, trees
+[problem:CodeForces-2277E] constructive algorithms, interactive, trees
 [problem:CodeForces-2276F] brute force, dp, dsu, games, greedy, implementation, math
 [problem:CodeForces-2275H] combinatorics, dp, math
+[problem:CodeForces-2272G] data structures, divide and conquer, dsu
 [problem:CodeForces-2266H] binary search, data structures, dp, greedy
 [problem:CodeForces-2261D2] constructive algorithms, data structures, dsu, graphs, hashing, trees, two pointers
 [problem:CodeForces-2258E] data structures, math, number theory
@@ -8698,6 +8741,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 2500
 
+[problem:CodeForces-2285E] data structures, greedy, implementation, sortings, two pointers
 [problem:CodeForces-2261F1] constructive algorithms, greedy, math
 [problem:CodeForces-2260F] brute force, dfs and similar, dsu, graphs, trees
 [problem:CodeForces-2258D] dp, greedy, implementation
@@ -9117,6 +9161,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 2600
 
+[problem:CodeForces-2285F] data structures, divide and conquer, dsu, graphs
 [problem:CodeForces-2273D] brute force, implementation, interactive, math
 [problem:CodeForces-2268D] data structures, dp, trees
 [problem:CodeForces-2267G] divide and conquer, dp, fft
@@ -9468,6 +9513,9 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 2700
 
+[problem:CodeForces-2284F] combinatorics, data structures, dp, math, matrices
+[problem:CodeForces-2284E] binary search, dfs and similar, graphs, interactive
+[problem:CodeForces-2283G] bitmasks, brute force, sortings
 [problem:CodeForces-2268E] data structures, fft, math, trees
 [problem:CodeForces-2264E2] brute force, combinatorics, dp, number theory
 [problem:CodeForces-2257F2] data structures, dp, matrices
@@ -9779,6 +9827,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 2800
 
+[problem:CodeForces-2279E] brute force, dfs and similar, matrices, meet-in-the-middle
 [problem:CodeForces-2271H1] dp, games, trees
 [problem:CodeForces-2264F] constructive algorithms, implementation, math
 [problem:CodeForces-2261G] bitmasks, data structures, divide and conquer, dp, greedy, sortings, two pointers
@@ -10970,6 +11019,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 3400
 
+[problem:CodeForces-2279F] bitmasks, graphs, greedy
 [problem:CodeForces-2255E2] data structures
 [problem:CodeForces-2180H1] games
 [problem:CodeForces-2174D] data structures, dp, greedy, trees
@@ -11314,6 +11364,12 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## Unrated
 
+[problem:CodeForces-2294F] dfs and similar, dp, implementation, trees
+[problem:CodeForces-2294E] constructive algorithms, dfs and similar, dp, graphs, greedy, shortest paths, trees
+[problem:CodeForces-2294D] bitmasks, brute force, dfs and similar, dp
+[problem:CodeForces-2294C] brute force, data structures, math
+[problem:CodeForces-2294B] constructive algorithms, math
+[problem:CodeForces-2294A] greedy
 [problem:CodeForces-2292H] dp, graphs, trees
 [problem:CodeForces-2292G] greedy, sortings
 [problem:CodeForces-2292F] constructive algorithms, dfs and similar, dsu, graphs
@@ -11346,56 +11402,6 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 [problem:CodeForces-2287B] binary search, greedy, two pointers
 [problem:CodeForces-2287A2] constructive algorithms, interactive
 [problem:CodeForces-2287A1] dp, greedy
-[problem:CodeForces-2285F] data structures, divide and conquer, dsu, graphs
-[problem:CodeForces-2285E] data structures, greedy, implementation, sortings, two pointers
-[problem:CodeForces-2285D] binary search, combinatorics, data structures, math
-[problem:CodeForces-2285C] combinatorics, data structures, math, sortings, two pointers
-[problem:CodeForces-2285B] combinatorics, math, strings
-[problem:CodeForces-2285A] constructive algorithms, math
-[problem:CodeForces-2284F] combinatorics, data structures, dp, math, matrices
-[problem:CodeForces-2284E] binary search, dfs and similar, graphs, interactive
-[problem:CodeForces-2284D] communication, constructive algorithms, dfs and similar, graphs, interactive, math, trees
-[problem:CodeForces-2284C2] brute force, dp, graphs, greedy, math, number theory
-[problem:CodeForces-2284C1] constructive algorithms, dp, graphs, greedy, math, number theory
-[problem:CodeForces-2284B] constructive algorithms, greedy, sortings
-[problem:CodeForces-2284A2] greedy, math, number theory
-[problem:CodeForces-2284A1] greedy, math, number theory
-[problem:CodeForces-2283G] bitmasks, brute force, sortings
-[problem:CodeForces-2283F] brute force, data structures, graphs, greedy
-[problem:CodeForces-2283E] combinatorics, dp
-[problem:CodeForces-2283D] brute force, constructive algorithms, dfs and similar, trees
-[problem:CodeForces-2283C] bitmasks, constructive algorithms
-[problem:CodeForces-2283B] brute force, number theory
-[problem:CodeForces-2283A] greedy, math, two pointers
-[problem:CodeForces-2280B] interactive
-[problem:CodeForces-2280A] brute force, implementation
-[problem:CodeForces-2279F] bitmasks, graphs, greedy
-[problem:CodeForces-2279E] brute force, dfs and similar, matrices, meet-in-the-middle
-[problem:CodeForces-2279D] constructive algorithms, dp, graphs, shortest paths
-[problem:CodeForces-2279C] brute force, greedy, math, sortings
-[problem:CodeForces-2279B] bitmasks, combinatorics, dp
-[problem:CodeForces-2279A] binary search, brute force, data structures, implementation
-[problem:CodeForces-2278G] bitmasks, dfs and similar, dp, hashing, number theory, trees
-[problem:CodeForces-2278F] dp, math, number theory
-[problem:CodeForces-2278E] constructive algorithms, greedy
-[problem:CodeForces-2278D] greedy
-[problem:CodeForces-2278C] greedy
-[problem:CodeForces-2278B] constructive algorithms, greedy
-[problem:CodeForces-2278A] implementation, sortings, strings
-[problem:CodeForces-2277F] data structures, dfs and similar, dsu, trees
-[problem:CodeForces-2277E] constructive algorithms, interactive, trees
-[problem:CodeForces-2277D2] bitmasks, brute force, divide and conquer, dp
-[problem:CodeForces-2277D1] binary search, bitmasks, brute force, greedy
-[problem:CodeForces-2277C] dfs and similar, greedy, trees
-[problem:CodeForces-2277B] constructive algorithms, greedy
-[problem:CodeForces-2277A] greedy
-[problem:CodeForces-2272G] data structures, divide and conquer, dsu
-[problem:CodeForces-2272F] dfs and similar, dp, games, trees
-[problem:CodeForces-2272E] binary search, greedy, two pointers
-[problem:CodeForces-2272D] brute force, constructive algorithms, dfs and similar, dp
-[problem:CodeForces-2272C] binary search, constructive algorithms, dp, greedy
-[problem:CodeForces-2272B] constructive algorithms, greedy
-[problem:CodeForces-2272A] brute force, constructive algorithms, greedy
 [problem:CodeForces-2214J] *special, brute force, games, interactive
 [problem:CodeForces-2214I] *special
 [problem:CodeForces-2214H] *special

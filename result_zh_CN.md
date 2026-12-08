@@ -36,10 +36,19 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 800
 
+* [Composite Permutation](https://codeforces.com/problemset/problem/2285/A): constructive algorithms math
+* [15K4JR3B (Hard Version)](https://codeforces.com/problemset/problem/2284/A2): greedy math number theory
+* [15K4JR3B (Easy Version)](https://codeforces.com/problemset/problem/2284/A1): greedy math number theory
+* [Rhythmic String](https://codeforces.com/problemset/problem/2283/B): brute force number theory
+* [Numbers on the Board](https://codeforces.com/problemset/problem/2283/A): greedy math two pointers
+* [Stakes and Shapes](https://codeforces.com/problemset/problem/2278/B): constructive algorithms greedy
+* [Fraction and Six](https://codeforces.com/problemset/problem/2278/A): implementation sortings strings
+* [Subset Selecting](https://codeforces.com/problemset/problem/2277/A): greedy
 * [Perfect Sandwiches](https://codeforces.com/problemset/problem/2276/A): greedy math
 * [Did Not Go to Print](https://codeforces.com/problemset/problem/2275/B): data structures implementation
 * [In Search of Convenience](https://codeforces.com/problemset/problem/2275/A): geometry implementation
 * [The Projections of Paco](https://codeforces.com/problemset/problem/2274/A): dfs and similar dp hashing implementation math
+* [Maximize One MEX](https://codeforces.com/problemset/problem/2272/A): brute force constructive algorithms greedy
 * [Robot Odd Moves](https://codeforces.com/problemset/problem/2271/A): constructive algorithms math
 * [SauSaGe Bank](https://codeforces.com/problemset/problem/2269/A): greedy math
 * [Fashionable Array](https://codeforces.com/problemset/problem/2267/B): brute force constructive algorithms sortings
@@ -1149,6 +1158,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 900
 
+* [Sequence Decreasing](https://codeforces.com/problemset/problem/2277/B): constructive algorithms greedy
 * [Min Matrices](https://codeforces.com/problemset/problem/2263/B): constructive algorithms
 * [Monocarp and Projects](https://codeforces.com/problemset/problem/2260/B): brute force math number theory
 * [Carrot Chopdown (Easy Version)](https://codeforces.com/problemset/problem/2258/B1): brute force games math
@@ -1506,8 +1516,12 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 1000
 
+* [Secret String Patterns](https://codeforces.com/problemset/problem/2280/B): interactive
+* [Are They the Same?](https://codeforces.com/problemset/problem/2280/A): brute force implementation
+* [Math and Physics](https://codeforces.com/problemset/problem/2278/C): greedy
 * [Replace and Compress](https://codeforces.com/problemset/problem/2276/B): implementation strings
 * [Unrequited Love](https://codeforces.com/problemset/problem/2275/C): brute force data structures
+* [Frogs Jump](https://codeforces.com/problemset/problem/2272/B): constructive algorithms greedy
 * [MEX Game](https://codeforces.com/problemset/problem/2271/B): games
 * [KiaKio and Squared Numbers](https://codeforces.com/problemset/problem/2269/B): brute force implementation
 * [AND, OR, Sort!](https://codeforces.com/problemset/problem/2266/C): greedy strings
@@ -1921,6 +1935,8 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 1100
 
+* [Diverse String](https://codeforces.com/problemset/problem/2285/B): combinatorics math strings
+* [Introduction to the Niche Internet](https://codeforces.com/problemset/problem/2284/B): constructive algorithms greedy sortings
 * [Subarrays](https://codeforces.com/problemset/problem/2276/C): math number theory
 * [Prefix](https://codeforces.com/problemset/problem/2274/B): greedy
 * [What's the Capital of France?](https://codeforces.com/problemset/problem/2261/B): bitmasks greedy math
@@ -2373,6 +2389,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 1200
 
+* [Lock and Unlock](https://codeforces.com/problemset/problem/2278/D): greedy
 * [K Is Important](https://codeforces.com/problemset/problem/2268/A): constructive algorithms greedy
 * [GCD Treasury](https://codeforces.com/problemset/problem/2267/C): greedy math number theory
 * [Floor of MEX (Easy Version)](https://codeforces.com/problemset/problem/2262/A1): constructive algorithms greedy
@@ -2838,8 +2855,12 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 1300
 
+* [Disgusting + GCD (Constructive Version)](https://codeforces.com/problemset/problem/2284/C1): constructive algorithms dp graphs greedy math number theory
+* [Big XOR](https://codeforces.com/problemset/problem/2283/C): bitmasks constructive algorithms
+* [Edge Addeleting](https://codeforces.com/problemset/problem/2277/C): dfs and similar greedy trees
 * [Precision Alignment](https://codeforces.com/problemset/problem/2275/D): binary search brute force greedy implementation
 * [Lavencia Oranges](https://codeforces.com/problemset/problem/2273/A): binary search constructive algorithms dp greedy
+* [Yet Another Black Cell Problem](https://codeforces.com/problemset/problem/2272/C): binary search constructive algorithms dp greedy
 * [Come Be My Friend, Don't Be So Scared (Easy Version)](https://codeforces.com/problemset/problem/2261/D1): constructive algorithms greedy math
 * [Maximize XOR, Minimize Operations](https://codeforces.com/problemset/problem/2260/C): bitmasks greedy
 * [Silhouette](https://codeforces.com/problemset/problem/2254/D): constructive algorithms math sortings
@@ -3316,6 +3337,9 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 1400
 
+* [Max Substitution](https://codeforces.com/problemset/problem/2285/C): combinatorics data structures math sortings two pointers
+* [Reverse and Double](https://codeforces.com/problemset/problem/2279/A): binary search brute force data structures implementation
+* [Swap and Negate](https://codeforces.com/problemset/problem/2278/E): constructive algorithms greedy
 * [Caveman](https://codeforces.com/problemset/problem/2276/D): combinatorics graphs
 * [XOR Problem](https://codeforces.com/problemset/problem/2271/C): bitmasks constructive algorithms graphs greedy math
 * [Backrooms Hill](https://codeforces.com/problemset/problem/2267/D): constructive algorithms dp greedy sortings two pointers
@@ -3787,6 +3811,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 1500
 
+* [Black, Gray and White](https://codeforces.com/problemset/problem/2283/D): brute force constructive algorithms dfs and similar trees
 * [Repentance Is Already on the Way](https://codeforces.com/problemset/problem/2275/E): dp implementation
 * [What a SauSaGe! It's All Meat](https://codeforces.com/problemset/problem/2268/B): bitmasks brute force data structures math
 * [Treasure Map Destruction (Constructive Version)](https://codeforces.com/problemset/problem/2259/E): 2-sat constructive algorithms greedy
@@ -4799,6 +4824,10 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 1700
 
+* [Disgusting + GCD (Checker Version)](https://codeforces.com/problemset/problem/2284/C2): brute force dp graphs greedy math number theory
+* [Balanced Subsets](https://codeforces.com/problemset/problem/2279/B): bitmasks combinatorics dp
+* [Number Operating (Easy Version)](https://codeforces.com/problemset/problem/2277/D1): binary search bitmasks brute force greedy
+* [Connecting the Conflicts](https://codeforces.com/problemset/problem/2272/D): brute force constructive algorithms dfs and similar dp
 * [Target Infection](https://codeforces.com/problemset/problem/2271/D): binary search brute force greedy implementation two pointers
 * [XOR Transformations (Easy Version)](https://codeforces.com/problemset/problem/2267/F1): bitmasks brute force implementation sortings
 * [Signs of Prefix Sums](https://codeforces.com/problemset/problem/2260/D): brute force constructive algorithms dfs and similar dp implementation
@@ -5322,6 +5351,8 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 1800
 
+* [Reverse Partition](https://codeforces.com/problemset/problem/2285/D): binary search combinatorics data structures math
+* [Anti-Productive](https://codeforces.com/problemset/problem/2279/C): brute force greedy math sortings
 * [Good Substrings](https://codeforces.com/problemset/problem/2276/E): combinatorics data structures dp greedy strings
 * [Tea Blend](https://codeforces.com/problemset/problem/2275/F): hashing math number theory
 * [Floor of MEX (Hard Version)](https://codeforces.com/problemset/problem/2262/A2): dp implementation math
@@ -5822,6 +5853,8 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 1900
 
+* [Partition of a Binary String](https://codeforces.com/problemset/problem/2283/E): combinatorics dp
+* [Modulo and Counting](https://codeforces.com/problemset/problem/2278/F): dp math number theory
 * [Copper Squander](https://codeforces.com/problemset/problem/2275/G): binary search data structures dsu graphs greedy math sortings ternary search
 * [Robot Championship](https://codeforces.com/problemset/problem/2273/B): constructive algorithms math
 * [Dr. Agos's Dark Mode](https://codeforces.com/problemset/problem/2264/D): brute force chinese remainder theorem constructive algorithms math strings
@@ -6364,6 +6397,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 2000
 
+* [The Theorem of Two Cans](https://codeforces.com/problemset/problem/2284/D): communication constructive algorithms dfs and similar graphs interactive math trees
 * [Clean Substrings](https://codeforces.com/problemset/problem/2267/E): combinatorics data structures math
 * [MEX Replacement](https://codeforces.com/problemset/problem/2266/F): binary search brute force greedy implementation math sortings
 * [Culling Game](https://codeforces.com/problemset/problem/2262/B): binary search data structures implementation two pointers
@@ -6867,6 +6901,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 * [Elimination of Players](https://codeforces.com/problemset/problem/2276/G): combinatorics dp math
 * [Matrix Puzzle](https://codeforces.com/problemset/problem/2273/C): brute force data structures implementation math matrices
+* [Memory Cell Interception](https://codeforces.com/problemset/problem/2272/E): binary search greedy two pointers
 * [Array Emptying](https://codeforces.com/problemset/problem/2271/E): binary search data structures greedy
 * [Busy Beaver](https://codeforces.com/problemset/problem/2257/E): brute force data structures divide and conquer dp greedy implementation sortings
 * [Even If the World Turns](https://codeforces.com/problemset/problem/2255/C): communication constructive algorithms expression parsing greedy interactive math number theory
@@ -7326,6 +7361,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 2200
 
+* [0s and 1s](https://codeforces.com/problemset/problem/2278/G): bitmasks dfs and similar dp hashing number theory trees
 * [Modular Tree](https://codeforces.com/problemset/problem/2266/G): dfs and similar dp greedy math number theory trees
 * [A Prime Flood (Easy Version)](https://codeforces.com/problemset/problem/2264/E1): combinatorics dp number theory
 * [Treasure Map Destruction (Counting Version)](https://codeforces.com/problemset/problem/2259/H): dfs and similar dp dsu graphs math
@@ -7806,6 +7842,10 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 2300
 
+* [Minimize the Graph](https://codeforces.com/problemset/problem/2283/F): brute force data structures graphs greedy
+* [Meta Graph](https://codeforces.com/problemset/problem/2279/D): constructive algorithms dp graphs shortest paths
+* [Number Operating (Hard Version)](https://codeforces.com/problemset/problem/2277/D2): bitmasks brute force divide and conquer dp
+* [Tree Reduction Game](https://codeforces.com/problemset/problem/2272/F): dfs and similar dp games trees
 * [Beautiful Pillers](https://codeforces.com/problemset/problem/2271/F): constructive algorithms data structures dp greedy implementation
 * [KiaKio and Energy Intervals](https://codeforces.com/problemset/problem/2268/C): binary search bitmasks data structures divide and conquer dsu greedy trees two pointers
 * [XOR Transformations (Hard Version)](https://codeforces.com/problemset/problem/2267/F2): bitmasks brute force data structures dfs and similar greedy math sortings strings trees
@@ -8227,8 +8267,11 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 2400
 
+* [Token Re-Moving](https://codeforces.com/problemset/problem/2277/F): data structures dfs and similar dsu trees
+* [Tree Guessing](https://codeforces.com/problemset/problem/2277/E): constructive algorithms interactive trees
 * [Permutation Coloring Game](https://codeforces.com/problemset/problem/2276/F): brute force dp dsu games greedy implementation math
 * [A Problem to Warm Up the Eyebrows](https://codeforces.com/problemset/problem/2275/H): combinatorics dp math
+* [Ranges](https://codeforces.com/problemset/problem/2272/G): data structures divide and conquer dsu
 * [Deque Malfunction](https://codeforces.com/problemset/problem/2266/H): binary search data structures dp greedy
 * [Come Be My Friend, Don't Be So Scared (Hard Version)](https://codeforces.com/problemset/problem/2261/D2): constructive algorithms data structures dsu graphs hashing trees two pointers
 * [DivMEX](https://codeforces.com/problemset/problem/2258/E): data structures math number theory
@@ -8698,6 +8741,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 2500
 
+* [Arithmetic Subarray](https://codeforces.com/problemset/problem/2285/E): data structures greedy implementation sortings two pointers
 * [Plegma II: Ask Me Any Cell (Easy Version)](https://codeforces.com/problemset/problem/2261/F1): constructive algorithms greedy math
 * [Edge Three-Coloring](https://codeforces.com/problemset/problem/2260/F): brute force dfs and similar dsu graphs trees
 * [Magic Tiles](https://codeforces.com/problemset/problem/2258/D): dp greedy implementation
@@ -9117,6 +9161,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 2600
 
+* [Mooclear Reactor 3](https://codeforces.com/problemset/problem/2285/F): data structures divide and conquer dsu graphs
 * [Aura Battle](https://codeforces.com/problemset/problem/2273/D): brute force implementation interactive math
 * [AghaBalaSar and Hamed](https://codeforces.com/problemset/problem/2268/D): data structures dp trees
 * [New LRT](https://codeforces.com/problemset/problem/2267/G): divide and conquer dp fft
@@ -9468,6 +9513,9 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 2700
 
+* [Fun Times](https://codeforces.com/problemset/problem/2284/F): combinatorics data structures dp math matrices
+* [My Mind Is Going](https://codeforces.com/problemset/problem/2284/E): binary search dfs and similar graphs interactive
+* [Order Statistics on the Graph](https://codeforces.com/problemset/problem/2283/G): bitmasks brute force sortings
 * [Kia Kio and Tree of Life](https://codeforces.com/problemset/problem/2268/E): data structures fft math trees
 * [A Prime Flood (Hard Version)](https://codeforces.com/problemset/problem/2264/E2): brute force combinatorics dp number theory
 * [Beaver's Jumping Track (Hard Version)](https://codeforces.com/problemset/problem/2257/F2): data structures dp matrices
@@ -9779,6 +9827,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 2800
 
+* [Save Me!](https://codeforces.com/problemset/problem/2279/E): brute force dfs and similar matrices meet-in-the-middle
 * [Personal Issues (Easy Version)](https://codeforces.com/problemset/problem/2271/H1): dp games trees
 * [Deranged Calculator](https://codeforces.com/problemset/problem/2264/F): constructive algorithms implementation math
 * [1 2 3 and XOR, Where Did Everybody Go?](https://codeforces.com/problemset/problem/2261/G): bitmasks data structures divide and conquer dp greedy sortings two pointers
@@ -10970,6 +11019,7 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## 3400
 
+* [The Stones of Nim](https://codeforces.com/problemset/problem/2279/F): bitmasks graphs greedy
 * [What Will Remain at the End? (Hard Version)](https://codeforces.com/problemset/problem/2255/E2): data structures
 * [Bug Is Feature (Unconditional Version)](https://codeforces.com/problemset/problem/2180/H1): games
 * [Secret Message](https://codeforces.com/problemset/problem/2174/D): data structures dp greedy trees
@@ -11314,6 +11364,12 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 
 ## Unrated
 
+* [Homecoming](https://codeforces.com/problemset/problem/2294/F): dfs and similar dp implementation trees
+* [Magnetic](https://codeforces.com/problemset/problem/2294/E): constructive algorithms dfs and similar dp graphs greedy shortest paths trees
+* [Drama](https://codeforces.com/problemset/problem/2294/D): bitmasks brute force dfs and similar dp
+* [Double Split Experiment](https://codeforces.com/problemset/problem/2294/C): brute force data structures math
+* [Koshary II](https://codeforces.com/problemset/problem/2294/B): constructive algorithms math
+* [Domino String](https://codeforces.com/problemset/problem/2294/A): greedy
 * [Missed Call](https://codeforces.com/problemset/problem/2292/H): dp graphs trees
 * [Soft Memories](https://codeforces.com/problemset/problem/2292/G): greedy sortings
 * [Pink-Black](https://codeforces.com/problemset/problem/2292/F): constructive algorithms dfs and similar dsu graphs
@@ -11346,56 +11402,6 @@ GitHub: <https://github.com/gtn1024/codeforces_problemset_by_rating>
 * [Satori Komeiji and the Metro](https://codeforces.com/problemset/problem/2287/B): binary search greedy two pointers
 * [Yukari Yakumo and the Boundary Stones (Hard Version)](https://codeforces.com/problemset/problem/2287/A2): constructive algorithms interactive
 * [Yukari Yakumo and the Boundary Stones (Easy Version)](https://codeforces.com/problemset/problem/2287/A1): dp greedy
-* [Mooclear Reactor 3](https://codeforces.com/problemset/problem/2285/F): data structures divide and conquer dsu graphs
-* [Arithmetic Subarray](https://codeforces.com/problemset/problem/2285/E): data structures greedy implementation sortings two pointers
-* [Reverse Partition](https://codeforces.com/problemset/problem/2285/D): binary search combinatorics data structures math
-* [Max Substitution](https://codeforces.com/problemset/problem/2285/C): combinatorics data structures math sortings two pointers
-* [Diverse String](https://codeforces.com/problemset/problem/2285/B): combinatorics math strings
-* [Composite Permutation](https://codeforces.com/problemset/problem/2285/A): constructive algorithms math
-* [Fun Times](https://codeforces.com/problemset/problem/2284/F): combinatorics data structures dp math matrices
-* [My Mind Is Going](https://codeforces.com/problemset/problem/2284/E): binary search dfs and similar graphs interactive
-* [The Theorem of Two Cans](https://codeforces.com/problemset/problem/2284/D): communication constructive algorithms dfs and similar graphs interactive math trees
-* [Disgusting + GCD (Checker Version)](https://codeforces.com/problemset/problem/2284/C2): brute force dp graphs greedy math number theory
-* [Disgusting + GCD (Constructive Version)](https://codeforces.com/problemset/problem/2284/C1): constructive algorithms dp graphs greedy math number theory
-* [Introduction to the Niche Internet](https://codeforces.com/problemset/problem/2284/B): constructive algorithms greedy sortings
-* [15K4JR3B (Hard Version)](https://codeforces.com/problemset/problem/2284/A2): greedy math number theory
-* [15K4JR3B (Easy Version)](https://codeforces.com/problemset/problem/2284/A1): greedy math number theory
-* [Order Statistics on the Graph](https://codeforces.com/problemset/problem/2283/G): bitmasks brute force sortings
-* [Minimize the Graph](https://codeforces.com/problemset/problem/2283/F): brute force data structures graphs greedy
-* [Partition of a Binary String](https://codeforces.com/problemset/problem/2283/E): combinatorics dp
-* [Black, Gray and White](https://codeforces.com/problemset/problem/2283/D): brute force constructive algorithms dfs and similar trees
-* [Big XOR](https://codeforces.com/problemset/problem/2283/C): bitmasks constructive algorithms
-* [Rhythmic String](https://codeforces.com/problemset/problem/2283/B): brute force number theory
-* [Numbers on the Board](https://codeforces.com/problemset/problem/2283/A): greedy math two pointers
-* [Secret String Patterns](https://codeforces.com/problemset/problem/2280/B): interactive
-* [Are They the Same?](https://codeforces.com/problemset/problem/2280/A): brute force implementation
-* [The Stones of Nim](https://codeforces.com/problemset/problem/2279/F): bitmasks graphs greedy
-* [Save Me!](https://codeforces.com/problemset/problem/2279/E): brute force dfs and similar matrices meet-in-the-middle
-* [Meta Graph](https://codeforces.com/problemset/problem/2279/D): constructive algorithms dp graphs shortest paths
-* [Anti-Productive](https://codeforces.com/problemset/problem/2279/C): brute force greedy math sortings
-* [Balanced Subsets](https://codeforces.com/problemset/problem/2279/B): bitmasks combinatorics dp
-* [Reverse and Double](https://codeforces.com/problemset/problem/2279/A): binary search brute force data structures implementation
-* [0s and 1s](https://codeforces.com/problemset/problem/2278/G): bitmasks dfs and similar dp hashing number theory trees
-* [Modulo and Counting](https://codeforces.com/problemset/problem/2278/F): dp math number theory
-* [Swap and Negate](https://codeforces.com/problemset/problem/2278/E): constructive algorithms greedy
-* [Lock and Unlock](https://codeforces.com/problemset/problem/2278/D): greedy
-* [Math and Physics](https://codeforces.com/problemset/problem/2278/C): greedy
-* [Stakes and Shapes](https://codeforces.com/problemset/problem/2278/B): constructive algorithms greedy
-* [Fraction and Six](https://codeforces.com/problemset/problem/2278/A): implementation sortings strings
-* [Token Re-Moving](https://codeforces.com/problemset/problem/2277/F): data structures dfs and similar dsu trees
-* [Tree Guessing](https://codeforces.com/problemset/problem/2277/E): constructive algorithms interactive trees
-* [Number Operating (Hard Version)](https://codeforces.com/problemset/problem/2277/D2): bitmasks brute force divide and conquer dp
-* [Number Operating (Easy Version)](https://codeforces.com/problemset/problem/2277/D1): binary search bitmasks brute force greedy
-* [Edge Addeleting](https://codeforces.com/problemset/problem/2277/C): dfs and similar greedy trees
-* [Sequence Decreasing](https://codeforces.com/problemset/problem/2277/B): constructive algorithms greedy
-* [Subset Selecting](https://codeforces.com/problemset/problem/2277/A): greedy
-* [Ranges](https://codeforces.com/problemset/problem/2272/G): data structures divide and conquer dsu
-* [Tree Reduction Game](https://codeforces.com/problemset/problem/2272/F): dfs and similar dp games trees
-* [Memory Cell Interception](https://codeforces.com/problemset/problem/2272/E): binary search greedy two pointers
-* [Connecting the Conflicts](https://codeforces.com/problemset/problem/2272/D): brute force constructive algorithms dfs and similar dp
-* [Yet Another Black Cell Problem](https://codeforces.com/problemset/problem/2272/C): binary search constructive algorithms dp greedy
-* [Frogs Jump](https://codeforces.com/problemset/problem/2272/B): constructive algorithms greedy
-* [Maximize One MEX](https://codeforces.com/problemset/problem/2272/A): brute force constructive algorithms greedy
 * [Special Problem](https://codeforces.com/problemset/problem/2214/J): *special brute force games interactive
 * [You Are a Robot](https://codeforces.com/problemset/problem/2214/I): *special
 * [Double Vision](https://codeforces.com/problemset/problem/2214/H): *special
